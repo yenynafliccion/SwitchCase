@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding:0%;
+    text-align: center;
+
+}
+.header{
+    background-color:orange;
+}
+.select{
+    padding: 10px;
+}
+.footer p{
+    padding: 20px;
+    font-size: large;
+    background-color: orangered;
+}
+.container h1 ,p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px;
+}
+option{
+    text-align: center;
+}
+.packages{
+    background-color: darksalmon;
+}
